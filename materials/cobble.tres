@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://0u7yoatosqyn"]
+
+[ext_resource type="Texture2D" uid="uid://dd5a6h7v0tjtr" path="res://images/cobble.png" id="1_6iygx"]
+
+[resource]
+albedo_texture = ExtResource("1_6iygx")
+uv1_triplanar = true
+texture_filter = 0

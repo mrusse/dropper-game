@@ -1,0 +1,209 @@
+[gd_scene load_steps=18 format=3 uid="uid://bs72ogkvdd7d6"]
+
+[ext_resource type="Script" uid="uid://bummvrtdpc8ua" path="res://addons/player/player.gd" id="1_ucva2"]
+[ext_resource type="Material" uid="uid://0u7yoatosqyn" path="res://materials/cobble.tres" id="2_7jco7"]
+[ext_resource type="Script" uid="uid://btyjnpyk47c8a" path="res://addons/player/game_over_canvas.gd" id="3_5hfox"]
+[ext_resource type="AudioStream" uid="uid://d4g2iolyao652" path="res://sounds/Cool Cat (Sequences) loop.mp3" id="3_6dqce"]
+[ext_resource type="AudioStream" uid="uid://ckkjffsv7y5kx" path="res://sounds/minecraft-alpha-damage-sound-effect.mp3" id="4_h60nn"]
+[ext_resource type="Script" uid="uid://dikxxc0pe64o6" path="res://addons/player/button.gd" id="5_0rk7u"]
+[ext_resource type="AudioStream" uid="uid://2u6ecyermn68" path="res://sounds/slow-mo.mp3" id="5_uhe1f"]
+[ext_resource type="Script" uid="uid://dg7udtf4n3ekv" path="res://addons/player/submit_score.gd" id="7_rcwxl"]
+[ext_resource type="Script" uid="uid://c01mk36a2fqxl" path="res://addons/player/restart.gd" id="8_vnn13"]
+[ext_resource type="Texture2D" uid="uid://dum2u4ld78ojq" path="res://images/copy.png" id="9_qk8yx"]
+[ext_resource type="Texture2D" uid="uid://ct8bqloddxwc2" path="res://images/copy_pressed.png" id="10_vhccx"]
+[ext_resource type="Texture2D" uid="uid://brj5l2sl5xc3f" path="res://images/copy_hover.png" id="11_vnn13"]
+[ext_resource type="Script" uid="uid://cv4vbqiy2gpxg" path="res://addons/player/copy_seed.gd" id="12_vhccx"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ucva2"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iof21"]
+radius = 0.4
+height = 1.8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eon52"]
+bg_color = Color(0.21960784, 0.21960784, 0.21960784, 0.8235294)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7jco7"]
+bg_color = Color(0.36078432, 0.36078432, 0.36078432, 0.80784315)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="Player" type="CharacterBody3D" groups=["player"]]
+script = ExtResource("1_ucva2")
+can_jump = false
+can_freefly = true
+input_left = "left"
+input_right = "right"
+input_forward = "forward"
+input_back = "back"
+
+[node name="Mesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+material_override = ExtResource("2_7jco7")
+cast_shadow = 0
+mesh = SubResource("CapsuleMesh_ucva2")
+
+[node name="Collider" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_iof21")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+
+[node name="PlayerCamera" type="Camera3D" parent="Head"]
+transform = Transform3D(1, 0, 0, 0, 1.0000001, 2.9802322e-08, 0, -2.9802322e-08, 1.0000001, 0, 0, 0)
+
+[node name="cat_song" type="AudioStreamPlayer" parent="Head" groups=["cat_song"]]
+stream = ExtResource("3_6dqce")
+autoplay = true
+bus = &"Music"
+
+[node name="slow_mo" type="AudioStreamPlayer" parent="Head"]
+stream = ExtResource("5_uhe1f")
+bus = &"SFX"
+
+[node name="GameOverCanvas" type="CanvasLayer" parent="."]
+visible = false
+script = ExtResource("3_5hfox")
+
+[node name="ColorRect" type="ColorRect" parent="GameOverCanvas"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.68500006)
+
+[node name="GameOverText" type="RichTextLabel" parent="GameOverCanvas/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -112.0
+offset_right = 179.5
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 54
+text = "Game Over"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Main Menu" type="Button" parent="GameOverCanvas/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -77.5
+offset_top = 133.5
+offset_right = 77.5
+offset_bottom = 176.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_eon52")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7jco7")
+action_mode = 0
+text = "Main Menu"
+script = ExtResource("5_0rk7u")
+
+[node name="Restart" type="Button" parent="GameOverCanvas/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -77.5
+offset_top = 76.5
+offset_right = 77.5
+offset_bottom = 119.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_eon52")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7jco7")
+action_mode = 0
+text = "Restart"
+script = ExtResource("8_vnn13")
+
+[node name="Submit Score" type="Button" parent="GameOverCanvas/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -77.0
+offset_top = 20.0
+offset_right = 78.0
+offset_bottom = 63.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_eon52")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7jco7")
+action_mode = 0
+text = "Submit Score"
+script = ExtResource("7_rcwxl")
+
+[node name="Name Text" type="LineEdit" parent="GameOverCanvas/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -135.64063
+offset_top = -26.5
+offset_right = 135.64063
+offset_bottom = 4.5
+grow_horizontal = 2
+grow_vertical = 2
+placeholder_text = "Name:"
+
+[node name="CopySeed" type="TextureButton" parent="GameOverCanvas/ColorRect"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -50.0
+offset_top = 9.999999
+offset_right = 150.0
+offset_bottom = 210.0
+grow_horizontal = 0
+scale = Vector2(0.2, 0.2)
+tooltip_text = "Copy Seed"
+accessibility_description = "Copy Seed"
+texture_normal = ExtResource("9_qk8yx")
+texture_pressed = ExtResource("10_vhccx")
+texture_hover = ExtResource("11_vnn13")
+stretch_mode = 5
+script = ExtResource("12_vhccx")
+
+[node name="oof" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_h60nn")
+bus = &"SFX"
+
+[node name="ScoreRequest" type="HTTPRequest" parent="." groups=["score_request"]]
+
+[connection signal="pressed" from="GameOverCanvas/ColorRect/Main Menu" to="GameOverCanvas/ColorRect/Main Menu" method="_on_pressed"]
+[connection signal="pressed" from="GameOverCanvas/ColorRect/Restart" to="GameOverCanvas/ColorRect/Restart" method="_on_pressed"]
+[connection signal="pressed" from="GameOverCanvas/ColorRect/Submit Score" to="GameOverCanvas/ColorRect/Submit Score" method="_on_pressed"]
+[connection signal="pressed" from="GameOverCanvas/ColorRect/CopySeed" to="GameOverCanvas/ColorRect/CopySeed" method="_on_pressed"]

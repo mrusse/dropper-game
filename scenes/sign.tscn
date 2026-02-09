@@ -1,0 +1,733 @@
+[gd_scene load_steps=3 format=3 uid="uid://bk7bo3uswl3rn"]
+
+[ext_resource type="ArrayMesh" uid="uid://base0w023ewm2" path="res://models/block.obj" id="1_8mw4b"]
+[ext_resource type="Material" uid="uid://bftaejsquycg2" path="res://materials/menu_blocks.tres" id="2_8mw4b"]
+
+[node name="Sign" type="Node3D"]
+
+[node name="D" type="Node3D" parent="."]
+
+[node name="Block" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.9604645e-08, 0, 2.2351742e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block2" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block3" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block4" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block5" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block12" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.9, 0, -0.8900001)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block13" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.9, 0, -1.94)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block14" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.8999999, 0, -2.99)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.9, 0, -4.04)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block6" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block7" type="MeshInstance3D" parent="D"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -6)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.05, 3.9, 0, -6.14)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="R" type="Node3D" parent="."]
+
+[node name="Block" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, 2.2351742e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block2" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block3" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block4" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block12" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.0000005, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block13" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -1.1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-5.2236505e-08, 0, 1, 0, 1, 0, -1.195032, 0, -4.371139e-08, 9.799999, 0, 1.4901161e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block14" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block5" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block6" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.900001, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.900001, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block7" type="MeshInstance3D" parent="R"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -6)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="R"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.0000005, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="R"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.000001, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="R"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="R2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.800001, 0, 0)
+
+[node name="Block" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, 2.2351742e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block2" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block3" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block4" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block12" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.0000005, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block13" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 8.9, 0, -1.1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-5.2236505e-08, 0, 1, 0, 1, 0, -1.195032, 0, -4.371139e-08, 9.799999, 0, 1.4901161e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block14" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block5" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block6" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.900001, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.900001, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block7" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.0000005, 0, -6)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.0000005, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.000001, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="R2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="O" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.900001, 0, 0)
+
+[node name="Block12" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.9, 0, -0.8900001)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block13" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.9, 0, -1.94)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block14" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.8999999, 0, -2.99)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.9, 0, -4.04)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.05, 3.9, 0, -6.14)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block19" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 0.10000038, 0, -0.8900001)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block20" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 0.10000038, 0, -1.94)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block21" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 0.09999943, 0, -2.99)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block22" type="MeshInstance3D" parent="O"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 0.10000038, 0, -4.04)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block23" type="MeshInstance3D" parent="O"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.05, 0.10000038, 0, -6.14)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="P" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.9, 0, 0)
+
+[node name="Block" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.9604645e-08, 0, 2.2351742e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block2" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block3" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block4" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block5" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.8999996, 0, -3.94)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block6" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block7" type="MeshInstance3D" parent="P"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -6)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="P"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.05, 3.8999996, 0, -6.04)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="P2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.8, 0, 0)
+
+[node name="Block" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.9604645e-08, 0, 2.2351742e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block2" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block3" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block4" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block5" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.5896957e-08, 0, 1, 0, 1, 0, -1.05, 0, -4.371139e-08, 3.8999996, 0, -3.94)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block6" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block7" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -6)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="P2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.05, 3.8999996, 0, -6.04)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="E" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.8, 0, 0)
+
+[node name="Block" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.9604645e-08, 0, 2.2351742e-08)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block2" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block3" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -2)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block4" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -3)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block5" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block6" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -5.9604645e-08, 0, -5)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block7" type="MeshInstance3D" parent="E"]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.7881393e-07, 0, -6)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block8" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block9" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0000002, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block10" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block11" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -7)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block12" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block13" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block14" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block15" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, -1)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block16" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block17" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")
+
+[node name="Block18" type="MeshInstance3D" parent="E"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -4)
+mesh = ExtResource("1_8mw4b")
+skeleton = NodePath("../../..")
+surface_material_override/0 = ExtResource("2_8mw4b")

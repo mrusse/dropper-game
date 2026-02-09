@@ -1,0 +1,593 @@
+[gd_scene load_steps=53 format=3 uid="uid://cswi63mj13v13"]
+
+[ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/player/player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dpedb705x0vqc" path="res://scenes/J.tscn" id="4_5vw27"]
+[ext_resource type="PackedScene" uid="uid://debq8dqh6iqva" path="res://scenes/I.tscn" id="5_kek77"]
+[ext_resource type="PackedScene" uid="uid://yk6ytpepnyrb" path="res://scenes/O.tscn" id="6_4c57u"]
+[ext_resource type="PackedScene" uid="uid://cxfql5v8hdgt5" path="res://scenes/T.tscn" id="6_efxa6"]
+[ext_resource type="PackedScene" uid="uid://cxhrjexhwd4h3" path="res://scenes/S.tscn" id="7_efxa6"]
+[ext_resource type="Script" uid="uid://btkawcpjkwbfi" path="res://scripts/block_spawner.gd" id="8_dg77c"]
+[ext_resource type="ArrayMesh" uid="uid://ki1lfroc07rl" path="res://models/Arrow.obj" id="9_4c57u"]
+[ext_resource type="Material" uid="uid://81blm8f1usv8" path="res://materials/block_blue.tres" id="9_kek77"]
+[ext_resource type="ArrayMesh" uid="uid://vadc4rh3pxx7" path="res://models/Sign.obj" id="10_efxa6"]
+[ext_resource type="Script" uid="uid://q2k3wbti4hb4" path="res://scripts/arrow.gd" id="11_0odxb"]
+[ext_resource type="Script" uid="uid://c82rner2ymuad" path="res://scripts/menu_camera.gd" id="11_dg77c"]
+[ext_resource type="Script" uid="uid://c7son4xmwb3hv" path="res://scripts/menu_canvas.gd" id="11_efxa6"]
+[ext_resource type="Material" uid="uid://dlq5tf0e52ndj" path="res://materials/arrow.tres" id="11_lswn8"]
+[ext_resource type="Script" uid="uid://dm23a2lktp3h5" path="res://scripts/volume_bar.gd" id="13_w48qg"]
+[ext_resource type="Texture2D" uid="uid://ckxjxo6kyfryn" path="res://images/sound_on.png" id="13_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://bk7bo3uswl3rn" path="res://scenes/sign.tscn" id="15_a6jrf"]
+[ext_resource type="Script" uid="uid://bt6mpyeqnrr7q" path="res://scripts/start_button.gd" id="15_vivmo"]
+[ext_resource type="Script" uid="uid://d3uyxtwnyr710" path="res://scripts/fps.gd" id="16_2cqfq"]
+[ext_resource type="Texture2D" uid="uid://bvmhrbnwgbv25" path="res://images/settings_3.png" id="16_82xsv"]
+[ext_resource type="Script" uid="uid://onhnixv8rqw0" path="res://scripts/menu_sign.gd" id="16_xuqvo"]
+[ext_resource type="Texture2D" uid="uid://v0xaajgpl8n0" path="res://images/settings_hover.png" id="17_getpj"]
+[ext_resource type="Material" uid="uid://bftaejsquycg2" path="res://materials/menu_blocks.tres" id="17_qsp4k"]
+[ext_resource type="Texture2D" uid="uid://b0dsk8llxgks0" path="res://images/settings_pressed.png" id="17_ryguw"]
+[ext_resource type="PackedScene" uid="uid://bnua247mq1dpu" path="res://scenes/time_item.tscn" id="17_yaehf"]
+[ext_resource type="Texture2D" uid="uid://ge8vneikqokh" path="res://images/inv_time.png" id="18_074og"]
+[ext_resource type="Texture2D" uid="uid://lv6ua67l22ck" path="res://images/inv_empty.png" id="19_cegan"]
+[ext_resource type="Script" uid="uid://d23b05st72tqt" path="res://scripts/settings_button.gd" id="19_d13ii"]
+[ext_resource type="Script" uid="uid://xgd5uvbcxcva" path="res://scripts/sfx_volume_bar.gd" id="20_0rl1p"]
+[ext_resource type="Script" uid="uid://c6o8jhuhkk5wv" path="res://scripts/seed_text.gd" id="21_1u8w0"]
+[ext_resource type="Texture2D" uid="uid://byahgmknns6av" path="res://images/music_on.png" id="21_htxhm"]
+[ext_resource type="Texture2D" uid="uid://sdnvyta6xodr" path="res://images/sound_off.png" id="21_jq2sk"]
+[ext_resource type="Texture2D" uid="uid://diedhk6d6rugj" path="res://images/music_off.png" id="23_4k2k6"]
+[ext_resource type="Script" uid="uid://c53yg13irrw3v" path="res://scripts/sfx_icon.gd" id="23_ok6jj"]
+[ext_resource type="Script" uid="uid://chraerq5s47xf" path="res://scripts/music_icon.gd" id="26_facbu"]
+[ext_resource type="Script" uid="uid://imsmr2xktjy3" path="res://scripts/exit_button.gd" id="26_kq58d"]
+[ext_resource type="Script" uid="uid://ioox563v1f6y" path="res://scripts/leaderboard_button.gd" id="27_seu75"]
+[ext_resource type="PackedScene" uid="uid://dmr0fcamx7t56" path="res://addons/virtual_joystick/virtual_joystick_scene.tscn" id="38_b1qrp"]
+[ext_resource type="Texture2D" uid="uid://bbsaijc0sxt3t" path="res://images/tint.png" id="38_come4"]
+[ext_resource type="Script" uid="uid://b52jdpqj16y5h" path="res://scripts/time_cover_bar.gd" id="39_h8e4i"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
+sky_top_color = Color(0, 0, 0, 1)
+sky_horizon_color = Color(0, 0, 0, 1)
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0, 0, 0, 1)
+energy_multiplier = 20.3
+
+[sub_resource type="Sky" id="Sky_ig7tw"]
+sky_material = SubResource("ProceduralSkyMaterial_7dm0k")
+
+[sub_resource type="Environment" id="Environment_0xm2m"]
+background_mode = 2
+sky = SubResource("Sky_ig7tw")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_efxa6"]
+albedo_color = Color(1, 1, 1, 0.6901961)
+metallic_specular = 0.2
+roughness = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4c57u"]
+size = Vector3(3, 5, 0.4)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_a6jrf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a6jrf"]
+transparency = 1
+albedo_color = Color(0, 0, 0, 0.9019608)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vivmo"]
+bg_color = Color(0.22091639, 0.22091639, 0.22091639, 0.82400006)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2cqfq"]
+bg_color = Color(0.3623615, 0.3623615, 0.3623615, 0.80700004)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cegan"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 0.8235294)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h8e4i"]
+bg_color = Color(0.19607843, 0.19607843, 0.19607843, 0.8235294)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b1qrp"]
+size = Vector2(120, 120)
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_0xm2m")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660255, -0.43301284, 0.25000003, 0.25000006, 0.058012664, 0.96650636, -0.43301275, 0.899519, 0.058012784, 0, 0, 0)
+sky_mode = 1
+
+[node name="Player" parent="." node_paths=PackedStringArray("Score_Label") instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.90000004, 0)
+visible = false
+can_move = false
+can_freefly = false
+slow_fall_duration_s = 4.0
+slow_fall_max_speed = 25.0
+Score_Label = NodePath("../Hotbar/Score")
+
+[node name="BlockSpawner" type="Node3D" parent="." node_paths=PackedStringArray("menu_camera", "proto_controller", "arrow_sign", "main_menu", "score_canvas", "fps_canvas", "touch_canvas") groups=["block_spawner"]]
+script = ExtResource("8_dg77c")
+piece_scenes = Array[PackedScene]([ExtResource("7_efxa6"), ExtResource("6_efxa6"), ExtResource("6_4c57u"), ExtResource("4_5vw27"), ExtResource("5_kek77")])
+player_path = NodePath("../Player")
+time_item_scene = ExtResource("17_yaehf")
+square_size_m = 75.0
+cell_size_m = 5.0
+pieces_per_layer = 50
+ahead_layers = 1
+behind_layers = 8
+base_block_material = ExtResource("9_kek77")
+menu_camera = NodePath("../MenuCamera")
+proto_controller = NodePath("../Player")
+arrow_sign = NodePath("../Arrow Sign")
+main_menu = NodePath("../MenuCanvas")
+score_canvas = NodePath("../Hotbar")
+fps_canvas = NodePath("../FPS")
+touch_canvas = NodePath("../TouchCanvas")
+
+[node name="Arrow Sign" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.2000003)
+visible = false
+
+[node name="Arrow" type="MeshInstance3D" parent="Arrow Sign"]
+mesh = ExtResource("9_4c57u")
+skeleton = NodePath("../..")
+surface_material_override/0 = ExtResource("11_lswn8")
+script = ExtResource("11_0odxb")
+arrow_material = ExtResource("11_lswn8")
+
+[node name="Sign" type="MeshInstance3D" parent="Arrow Sign"]
+mesh = ExtResource("10_efxa6")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_efxa6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Arrow Sign"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10000014, 2.5, -0.19999981)
+visible = false
+shape = SubResource("BoxShape3D_4c57u")
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="Arrow Sign"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24999928, 3.3499994, 4.7683716e-07)
+size = Vector3(6.7000003, 9.1, 3.8)
+
+[node name="MenuCamera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 25, 15)
+script = ExtResource("11_dg77c")
+
+[node name="MenuSign" parent="MenuCamera" instance=ExtResource("15_a6jrf")]
+transform = Transform3D(0.25, 0, 0, 0, -2.2351742e-08, -0.25, 0, 0.25, -2.2351742e-08, -5.1, 0.849, -6.93)
+script = ExtResource("16_xuqvo")
+sign_material = ExtResource("17_qsp4k")
+
+[node name="DarkenPlane" type="MeshInstance3D" parent="MenuCamera"]
+transform = Transform3D(50, 0, 0, 0, -8.940697e-08, -50.000004, 0, 1, 0, 0.6999998, 2.899211, -14.171439)
+mesh = SubResource("PlaneMesh_a6jrf")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_a6jrf")
+
+[node name="MenuCanvas" type="CanvasLayer" parent="." node_paths=PackedStringArray("menu_camera", "player")]
+layer = -100
+script = ExtResource("11_efxa6")
+menu_camera = NodePath("../MenuCamera")
+player = NodePath("../Player")
+
+[node name="ColorRect" type="ColorRect" parent="MenuCanvas"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.68700004)
+
+[node name="MusicVolumeBar" type="HSlider" parent="MenuCanvas"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -143.0
+offset_top = 11.0
+offset_right = -11.0
+offset_bottom = 44.0
+grow_horizontal = 0
+max_value = 1.5
+step = 0.1
+script = ExtResource("13_w48qg")
+icon_path = NodePath("../MusicIcon")
+
+[node name="SFXVolumeBar" type="HSlider" parent="MenuCanvas"]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -143.0
+offset_top = 53.0
+offset_right = -11.0
+offset_bottom = 86.0
+grow_horizontal = 0
+max_value = 1.5
+step = 0.1
+value = 0.8
+script = ExtResource("20_0rl1p")
+icon_path = NodePath("../SFXIcon")
+
+[node name="SFXIcon" type="TextureButton" parent="MenuCanvas"]
+visible = false
+texture_filter = 2
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -188.0
+offset_top = 50.0
+offset_right = 68.0
+offset_bottom = 306.0
+grow_horizontal = 0
+scale = Vector2(0.15, 0.15)
+tooltip_text = "SFX"
+toggle_mode = true
+texture_normal = ExtResource("13_ycdy4")
+texture_pressed = ExtResource("21_jq2sk")
+stretch_mode = 5
+script = ExtResource("23_ok6jj")
+slider_path = NodePath("../SFXVolumeBar")
+
+[node name="MusicIcon" type="TextureButton" parent="MenuCanvas"]
+visible = false
+texture_filter = 2
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -193.0
+offset_top = 8.0
+offset_right = 63.0
+offset_bottom = 264.0
+grow_horizontal = 0
+scale = Vector2(0.15, 0.15)
+tooltip_text = "Music"
+toggle_mode = true
+texture_normal = ExtResource("21_htxhm")
+texture_pressed = ExtResource("23_4k2k6")
+stretch_mode = 5
+script = ExtResource("26_facbu")
+slider_path = NodePath("../MusicVolumeBar")
+
+[node name="SettingsButton" type="TextureButton" parent="MenuCanvas"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 264.0
+offset_bottom = 264.0
+scale = Vector2(0.15, 0.15)
+texture_normal = ExtResource("16_82xsv")
+texture_pressed = ExtResource("17_ryguw")
+texture_hover = ExtResource("17_getpj")
+stretch_mode = 3
+script = ExtResource("19_d13ii")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MenuCanvas"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -179.75
+offset_top = -112.0
+offset_right = 179.75
+offset_bottom = -38.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 54
+text = "Dropper"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartButton" type="Button" parent="MenuCanvas" node_paths=PackedStringArray("menu_camera", "proto_controller", "arrow_sign", "main_menu", "score_canvas", "fps_canvas", "touch_canvas")]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.5
+offset_top = -21.5
+offset_right = 76.5
+offset_bottom = 21.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_vivmo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2cqfq")
+action_mode = 0
+text = "Start
+"
+script = ExtResource("15_vivmo")
+menu_camera = NodePath("../../MenuCamera")
+proto_controller = NodePath("../../Player")
+arrow_sign = NodePath("../../Arrow Sign")
+main_menu = NodePath("..")
+score_canvas = NodePath("../../Hotbar")
+fps_canvas = NodePath("../../FPS")
+touch_canvas = NodePath("../../TouchCanvas")
+
+[node name="ExitButton" type="Button" parent="MenuCanvas"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.5
+offset_top = 92.5
+offset_right = 76.5
+offset_bottom = 135.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_vivmo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2cqfq")
+action_mode = 0
+text = "Quit"
+script = ExtResource("26_kq58d")
+
+[node name="LeaderboardButton" type="Button" parent="MenuCanvas"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.5
+offset_top = 35.5
+offset_right = 76.5
+offset_bottom = 78.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_vivmo")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2cqfq")
+action_mode = 0
+text = "Leaderboard"
+script = ExtResource("27_seu75")
+
+[node name="SettingsPanel" type="Panel" parent="MenuCanvas"]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -236.5
+offset_top = -102.0
+offset_right = 236.5
+offset_bottom = -39.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_cegan")
+
+[node name="SeedText" type="LineEdit" parent="MenuCanvas/SettingsPanel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -220.0
+offset_top = -47.0
+offset_right = 216.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+placeholder_text = "Seed:"
+emoji_menu_enabled = false
+script = ExtResource("21_1u8w0")
+
+[node name="FirefoxWarning" type="RichTextLabel" parent="MenuCanvas"]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -417.25
+offset_right = 417.25
+offset_bottom = 40.0
+grow_horizontal = 2
+theme_override_colors/default_color = Color(0.9999997, 0.12457236, 0.08649377, 1)
+text = "Warning: Dropper is best played in Chrome, Firefox may have reduced performance."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ControlsPanel" type="Panel" parent="MenuCanvas"]
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 45.0
+offset_top = -139.0
+offset_right = 245.0
+offset_bottom = -39.0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_h8e4i")
+
+[node name="ControlText" type="RichTextLabel" parent="MenuCanvas/ControlsPanel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 6.0
+offset_right = 189.0
+offset_bottom = 91.0
+text = "Controls:
+Movement  - WASD
+Time Bomb - Space"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InfoPanel" type="Panel" parent="MenuCanvas"]
+visible = false
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -245.0
+offset_top = -139.0
+offset_right = -45.0
+offset_bottom = -39.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_h8e4i")
+
+[node name="InfoText" type="RichTextLabel" parent="MenuCanvas/InfoPanel"]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 6.0
+offset_right = 189.0
+offset_bottom = 91.0
+text = "Info:
+Made by Duct for 
+Guava's Game Gam"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FPS" type="CanvasLayer" parent="."]
+visible = false
+script = ExtResource("16_2cqfq")
+
+[node name="Label" type="Label" parent="FPS"]
+offset_left = 8.0
+offset_top = 5.0
+offset_right = 48.0
+offset_bottom = 28.0
+
+[node name="Hotbar" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Score" type="Label" parent="Hotbar" groups=["score_label"]]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -58.0
+offset_right = 20.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Inv Time" type="TextureRect" parent="Hotbar" groups=["inv_time"]]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -134.0
+offset_right = 138.0
+offset_bottom = -21.0
+grow_vertical = 0
+texture = ExtResource("18_074og")
+expand_mode = 1
+
+[node name="Inv Empty" type="TextureRect" parent="Hotbar" groups=["inv_empty"]]
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = -134.0
+offset_right = 138.0
+offset_bottom = -21.0
+grow_vertical = 0
+texture = ExtResource("19_cegan")
+expand_mode = 1
+
+[node name="Inv Number" type="Label" parent="Hotbar" groups=["inv_number"]]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -83.0
+offset_right = 120.0
+offset_bottom = -29.0
+grow_vertical = 0
+theme_override_font_sizes/font_size = 39
+text = "1"
+horizontal_alignment = 2
+
+[node name="TimeCoverBar" type="TextureProgressBar" parent="Hotbar" groups=["inv_time_cooldown"]]
+visible = false
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 46.0
+offset_top = -113.0
+offset_right = 158.0
+offset_bottom = -1.0
+grow_vertical = 0
+scale = Vector2(0.68, 0.68)
+max_value = 1.0
+step = 0.1
+fill_mode = 3
+texture_progress = ExtResource("38_come4")
+script = ExtResource("39_h8e4i")
+
+[node name="TouchCanvas" type="CanvasLayer" parent="."]
+layer = 100
+visible = false
+
+[node name="Virtual Joystick" parent="TouchCanvas" instance=ExtResource("38_b1qrp")]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -523.0
+offset_top = -533.0
+offset_right = -223.0
+offset_bottom = -233.0
+grow_horizontal = 0
+scale = Vector2(2, 2)
+clampzone_size = 100.0
+visibility_mode = 1
+action_left = "left"
+action_right = "right"
+action_up = "forward"
+action_down = "back"
+
+[node name="Control" type="Control" parent="TouchCanvas"]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 80.67
+offset_top = -77.94501
+offset_right = 120.66991
+offset_bottom = -37.945007
+grow_vertical = 0
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="TouchCanvas/Control"]
+z_index = 100
+shape = SubResource("RectangleShape2D_b1qrp")
+action = "ui_accept"
+visibility_mode = 1
+
+[node name="TimeItem" parent="." instance=ExtResource("17_yaehf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
+visible = false
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 5, 8)
+visible = false
+
+[connection signal="pressed" from="MenuCanvas/SettingsButton" to="MenuCanvas/SettingsButton" method="_on_pressed"]
+[connection signal="pressed" from="MenuCanvas/StartButton" to="MenuCanvas/StartButton" method="_on_pressed"]
+[connection signal="pressed" from="MenuCanvas/ExitButton" to="MenuCanvas/ExitButton" method="_on_pressed"]
+[connection signal="pressed" from="MenuCanvas/LeaderboardButton" to="MenuCanvas/LeaderboardButton" method="_on_pressed"]

@@ -1,0 +1,43 @@
+[gd_scene load_steps=6 format=3 uid="uid://bnua247mq1dpu"]
+
+[ext_resource type="Script" uid="uid://dvxq0seovq1pr" path="res://scripts/time_item_area.gd" id="1_ni1qp"]
+[ext_resource type="AudioStream" uid="uid://chyud41knp2ja" path="res://sounds/time_ball.mp3" id="2_l3a1u"]
+[ext_resource type="Texture2D" uid="uid://dveehh8711vql" path="res://images/timer.png" id="3_axgpr"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_l3a1u"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k3f50"]
+transparency = 1
+albedo_color = Color(1, 0.9843137, 0, 0.4509804)
+rim_enabled = true
+rim = 0.38
+distance_fade_mode = 1
+distance_fade_min_distance = 75.0
+distance_fade_max_distance = 1.0
+stencil_flags = 2
+
+[node name="TimeItem" type="Node3D"]
+
+[node name="TimeItemArea" type="Area3D" parent="."]
+audio_bus_override = true
+audio_bus_name = &"SFX"
+script = ExtResource("1_ni1qp")
+pickup_sfx = ExtResource("2_l3a1u")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TimeItemArea"]
+transform = Transform3D(1.25, 0, 0, 0, 1.25, 0, 0, 0, 1.25, 0, 0, 0)
+visible = false
+shape = SubResource("SphereShape3D_l3a1u")
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="TimeItemArea"]
+material = SubResource("StandardMaterial3D_k3f50")
+
+[node name="Sprite3D" type="Sprite3D" parent="TimeItemArea"]
+transform = Transform3D(0.3, 0, 0, 0, -1.3113417e-08, -0.3, 0, 0.3, -1.3113417e-08, 0, 0, 0)
+sorting_offset = 1.0
+billboard = 1
+shaded = true
+no_depth_test = true
+texture = ExtResource("3_axgpr")
+
+[connection signal="body_entered" from="TimeItemArea" to="TimeItemArea" method="_on_body_entered"]
